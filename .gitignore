@@ -1,0 +1,3 @@
+node_modules
+PORT=5000
+MONGO_URI=mongodb+srv://divya26vijay04_db_user:1umBGL6g5irLsEPq@cluster0.tdcxibt.mongodb.net/
